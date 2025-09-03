@@ -1,0 +1,13 @@
+{
+    "maven.executable.path": "D:\\AppGallery\\Software\\apache-maven-3.6.3\\bin\\mvn.cmd",
+    "maven.settingsFile": "D:\\AppGallery\\Software\\apache-maven-3.6.3\\conf\\settings.xml",
+
+    
+    "java.jdt.ls.java.home": "D:\\AppGallery\\Software\\jdk-21.0.2",  // 确保JDK与Maven兼容
+    "maven.terminal.customEnv": [
+
+        {"name": "JAVA_HOME", "value": "D:\\AppGallery\\Software\\jdk-21.0.2", "environmentVariable": "true"}
+    ],
+    "maven.view": "flat",
+    "maven.terminal.useJavaHome": true
+}
