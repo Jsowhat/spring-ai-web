@@ -16,7 +16,7 @@ spring:
         id-field-name: id
         embeddingDimension: 1024
     dashscope:
-      api-key: sk-a9df6aa8858640dcbb3af4c6016eae87
+      api-key: xxxx
       # base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
       chat:
         options:
